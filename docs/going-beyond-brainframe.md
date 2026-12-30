@@ -96,6 +96,16 @@ Over time, these links will expand to include information *about* the tools.
 
 * [Calibre](https://calibre-ebook.com/)
 
+### Read It Later and Feed Readers
+
+* [FreshRSS](https://freshrss.org/)
+* [Instapaper](https://www.instapaper.com/)
+* [Karakeep](https://karakeep.com/)
+* [Miniflux](https://miniflux.app/)
+* [OpenTodo Read](https://read.open-todo.app/)
+* [Readwise Reader](https://readwise.io/read)
+* [wallabag](https://wallabag.org/)
+
 ### File Sync and Storage
 
 * [Dropbox](https://dropbox.com/)
