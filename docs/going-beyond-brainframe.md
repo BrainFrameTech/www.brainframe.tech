@@ -67,6 +67,7 @@ Over time, these links will expand to include information *about* the tools.
 * [AFFiNE](https://affine.pro/)
 * [Anytype](https://anytype.io/)
 * [Capacities](https://capacities.io/)
+* [Exprism](https://exprism.app)
 * [Google Keep](https://keep.google.com/)
 * [Joplin](https://joplinapp.org/)
 * [Logseq](https://logseq.com/)
